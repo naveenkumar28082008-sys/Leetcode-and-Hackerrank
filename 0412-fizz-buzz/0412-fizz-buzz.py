@@ -1,16 +1,16 @@
 class Solution:
     def fizzBuzz(self, n: int) -> list[str]:
-        res: list[str] = []
+        li: list[str] = []
         for i in range(1, n + 1):
             if i % 15 == 0:
-                res.append("FizzBuzz")
+                li.append("FizzBuzz")
             elif i % 3 == 0:
-                res.append("Fizz")
+                li.append("Fizz")
             elif i % 5 == 0:
-                res.append("Buzz")
+                li.append("Buzz")
             else:
-                res.append(str(i))
-        return res
+                li.append(str(i))
+        return li
 
 # Synced seamlessly with LeetHub Pro
 # Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
